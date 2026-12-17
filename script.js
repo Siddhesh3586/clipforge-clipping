@@ -2,9 +2,17 @@
 const $ = (id) => document.getElementById(id);
 
 // Mobile menu
-$("menuBtn").addEventListener("click", () => $("navMenu").classList.toggle("open"));
+const menuBtn = $("menuBtn"), navMenu = $("navMenu");
+function setMenu(open) {
+  navMenu.classList.toggle("open", open);
+  menuBtn.setAttribute("aria-expanded", String(open));
+}
+menuBtn.addEventListener("click", () => setMenu(!navMenu.classList.contains("open")));
 document.querySelectorAll("#navMenu a").forEach((link) =>
-  link.addEventListener("click", () => $("navMenu").classList.remove("open")));
+  link.addEventListener("click", () => setMenu(false)));
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") setMenu(false);
+});
 
 // Scroll-reveal animations
 const revealObserver = "IntersectionObserver" in window
@@ -24,8 +32,10 @@ document.querySelectorAll(".reveal").forEach((el) => {
 });
 
 // Animated counters in the hero
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 function animateCount(el) {
   const target = Number(el.dataset.count);
+  if (prefersReducedMotion) { el.textContent = target; return; }
   const start = performance.now();
   const duration = 1400;
   function tick(now) {
@@ -55,8 +65,14 @@ document.querySelectorAll(".faq-item button").forEach((btn) => {
   btn.addEventListener("click", () => {
     const item = btn.parentElement;
     const wasOpen = item.classList.contains("open");
-    document.querySelectorAll(".faq-item.open").forEach((open) => open.classList.remove("open"));
-    if (!wasOpen) item.classList.add("open");
+    document.querySelectorAll(".faq-item.open").forEach((open) => {
+      open.classList.remove("open");
+      open.querySelector("button").setAttribute("aria-expanded", "false");
+    });
+    if (!wasOpen) {
+      item.classList.add("open");
+      btn.setAttribute("aria-expanded", "true");
+    }
   });
 });
 
@@ -70,21 +86,48 @@ function toast(message) {
   toastTimer = setTimeout(() => el.classList.remove("show"), 3200);
 }
 
-// Booking form (demo: saved in this browser only)
+// WhatsApp contact (leads go straight to the owner's WhatsApp)
+const WHATSAPP_NUMBER = "917021142262";
+function openWhatsApp(text) {
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+}
+
+// Automation link box: sends the client's long-video link to WhatsApp to start clipping
+$("autoForm").addEventListener("submit", (event) => {
+  event.preventDefault();
+  const link = $("autoLink").value.trim();
+  openWhatsApp(`Hi ClipForge! Please turn this long video into viral clips (same-day delivery): ${link}`);
+  toast("WhatsApp khul raha hai — bas Send dabana hai 💬");
+});
+
+// Booking form: opens WhatsApp with the client's details pre-filled
 $("bookForm").addEventListener("submit", (event) => {
   event.preventDefault();
-  const leads = JSON.parse(localStorage.getItem("clipforge-leads") || "[]");
-  leads.unshift({
-    name: $("bkName").value.trim(),
-    email: $("bkEmail").value.trim(),
-    channel: $("bkChannel").value.trim(),
-    plan: $("bkPlan").value,
-    message: $("bkMsg").value.trim(),
-    date: new Date().toISOString(),
-  });
-  localStorage.setItem("clipforge-leads", JSON.stringify(leads));
-  event.target.reset();
-  $("bkPlan").selectedIndex = 1;
+  const text = [
+    "Hi ClipForge! I want viral clips for my channel.",
+    `Name: ${$("bkName").value.trim()}`,
+    `Email: ${$("bkEmail").value.trim()}`,
+    `Channel: ${$("bkChannel").value.trim()}`,
+    `Plan: ${$("bkPlan").value}`,
+    $("bkMsg").value.trim() ? `About my content: ${$("bkMsg").value.trim()}` : "",
+  ].filter(Boolean).join("\n");
+  openWhatsApp(text);
   $("formSuccess").hidden = false;
-  toast("Request sent! We'll reply within 24 hours 🚀");
+  toast("WhatsApp khul raha hai — bas Send dabana hai 💬");
 });
+
+// Scroll progress hairline + header depth on scroll
+const progressBar = $("scrollProgress");
+const headerEl = document.querySelector(".header");
+let scrollTicking = false;
+function updateScrollUI() {
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  const ratio = max > 0 ? Math.min(window.scrollY / max, 1) : 0;
+  if (progressBar) progressBar.style.transform = `scaleX(${ratio})`;
+  if (headerEl) headerEl.classList.toggle("scrolled", window.scrollY > 24);
+  scrollTicking = false;
+}
+window.addEventListener("scroll", () => {
+  if (!scrollTicking) { scrollTicking = true; requestAnimationFrame(updateScrollUI); }
+}, { passive: true });
+updateScrollUI();

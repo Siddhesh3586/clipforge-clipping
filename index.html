@@ -4,52 +4,63 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ClipForge — We Turn Long Videos Into Viral Clips</title>
-  <meta name="description" content="ClipForge turns podcasts, livestreams and long videos into viral Reels, Shorts and TikToks in 24-48 hours." />
+  <meta name="description" content="ClipForge turns podcasts, livestreams and long videos into viral Reels, Shorts and TikToks with same-day delivery. First month 50% off." />
+  <meta name="theme-color" content="#070a08" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ClipForge — We Turn Long Videos Into Viral Clips" />
+  <meta property="og:description" content="Podcasts, livestreams and long videos turned into ready-to-post Reels, Shorts & TikToks — same-day delivery, first month 50% off." />
+  <meta property="og:url" content="https://siddhesh3586.github.io/clipforge-clipping/" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="canonical" href="https://siddhesh3586.github.io/clipforge-clipping/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23070a08'/%3E%3Cpath d='M26 20l20 12-20 12z' fill='%239be15d'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://images.unsplash.com" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <header class="header">
     <a class="logo" href="#">Clip<span>Forge</span></a>
     <nav class="nav" id="navMenu">
       <a href="#services">Services</a>
       <a href="#work">Work</a>
+      <a href="#automation">Automation</a>
       <a href="#process">Process</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
     </nav>
     <div class="header-actions">
-      <a class="btn primary small" href="#book">Book a Call</a>
-      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <a class="btn primary small" href="https://wa.me/917021142262?text=Hi%20ClipForge!%20I%20want%20viral%20clips%20for%20my%20channel." target="_blank" rel="noopener">Chat on WhatsApp</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">☰</button>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- Hero -->
     <section class="hero">
       <div class="hero-text">
-        <p class="eyebrow">🎬 CLIPPING AGENCY FOR CREATORS</p>
+        <p class="eyebrow"><span class="rec-dot" aria-hidden="true"></span>CLIPPING AGENCY FOR CREATORS</p>
         <h1>We turn long videos into <span class="grad">viral clips.</span></h1>
         <p class="sub">Podcasts, livestreams, webinars — send us the long video, we find the moments
-          worth sharing and deliver ready-to-post Reels, Shorts &amp; TikToks in 24–48 hours.</p>
+          worth sharing and deliver ready-to-post Reels, Shorts &amp; TikToks the same day. First month is 50% off.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#book">Get My Clips 🚀</a>
+          <a class="btn primary" href="https://wa.me/917021142262?text=Hi%20ClipForge!%20I%20want%20viral%20clips%20for%20my%20channel." target="_blank" rel="noopener">Get My Clips on WhatsApp</a>
           <a class="btn ghost" href="#work">See Our Work</a>
         </div>
         <div class="stats">
           <div><strong><span class="count" data-count="500">0</span>+</strong><span>Clips delivered</span></div>
           <div><strong><span class="count" data-count="50">0</span>M+</strong><span>Views generated</span></div>
-          <div><strong><span class="count" data-count="24">0</span>h</strong><span>Fast turnaround</span></div>
+          <div><strong>Same day</strong><span>Clip delivery</span></div>
         </div>
       </div>
       <div class="hero-clips" aria-hidden="true">
         <figure class="clip-card tilt-left">
           <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=500&q=70" alt="" fetchpriority="high" decoding="async" />
-          <figcaption><span class="play">▶</span><strong>2.4M views</strong><small>Podcast clip</small></figcaption>
+          <span class="rec-badge">● REC</span><span class="tc">00:00:42:12</span><figcaption><span class="play">▶</span><strong>2.4M views</strong><small>Podcast clip</small></figcaption>
         </figure>
         <figure class="clip-card tilt-right">
           <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=500&q=70" alt="" decoding="async" />
-          <figcaption><span class="play">▶</span><strong>5.1M views</strong><small>Stream clip</small></figcaption>
+          <span class="rec-badge">● REC</span><span class="tc">00:01:07:03</span><figcaption><span class="play">▶</span><strong>5.1M views</strong><small>Stream clip</small></figcaption>
         </figure>
       </div>
     </section>
@@ -71,7 +82,8 @@
         <article class="card reveal"><span>💬</span><h3>Captions &amp; Subtitles</h3><p>Animated word-by-word captions in your brand style. 85% of viewers watch on mute.</p></article>
         <article class="card reveal"><span>🪝</span><h3>Hooks &amp; Thumbnails</h3><p>First-3-seconds hooks and scroll-stopping covers that make people tap.</p></article>
         <article class="card reveal"><span>📱</span><h3>All Platforms</h3><p>One clip, perfectly sized for Reels, Shorts and TikTok — 9:16, safe zones checked.</p></article>
-        <article class="card reveal"><span>⚡</span><h3>24–48h Delivery</h3><p>Trend windows are short. Your clips land while the topic is still trending.</p></article>
+        <article class="card reveal"><span>🚀</span><h3>Posting &amp; Scheduling</h3><p>We don't just clip — we post and schedule your clips across Reels, Shorts and TikTok.</p></article>
+        <article class="card reveal"><span>⚡</span><h3>Same-Day Delivery</h3><p>Trend windows are short. Send your video today, get ready-to-post clips today.</p></article>
       </div>
     </section>
 
@@ -82,20 +94,40 @@
       <div class="work-grid">
         <figure class="work-card reveal">
           <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=500&q=70" alt="Podcast clip" loading="lazy" decoding="async" />
-          <figcaption><span class="play">▶</span><strong>2.4M</strong><small>Business podcast</small></figcaption>
+          <figcaption><span class="play">▶</span><strong>2.4M</strong><span class="views-bar" aria-hidden="true"><i style="--w:62%"></i></span><small>Business podcast</small></figcaption>
         </figure>
         <figure class="work-card reveal">
           <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=500&q=70" alt="Gaming stream clip" loading="lazy" decoding="async" />
-          <figcaption><span class="play">▶</span><strong>5.1M</strong><small>Gaming stream</small></figcaption>
+          <figcaption><span class="play">▶</span><strong>5.1M</strong><span class="views-bar" aria-hidden="true"><i style="--w:100%"></i></span><small>Gaming stream</small></figcaption>
         </figure>
         <figure class="work-card reveal">
           <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=500&q=70" alt="Fitness clip" loading="lazy" decoding="async" />
-          <figcaption><span class="play">▶</span><strong>1.8M</strong><small>Fitness creator</small></figcaption>
+          <figcaption><span class="play">▶</span><strong>1.8M</strong><span class="views-bar" aria-hidden="true"><i style="--w:47%"></i></span><small>Fitness creator</small></figcaption>
         </figure>
         <figure class="work-card reveal">
           <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=500&q=70" alt="Business talk clip" loading="lazy" decoding="async" />
-          <figcaption><span class="play">▶</span><strong>3.2M</strong><small>Startup talk</small></figcaption>
+          <figcaption><span class="play">▶</span><strong>3.2M</strong><span class="views-bar" aria-hidden="true"><i style="--w:79%"></i></span><small>Startup talk</small></figcaption>
         </figure>
+      </div>
+    </section>
+
+
+    <!-- Automation -->
+    <section class="section" id="automation">
+      <p class="eyebrow">CLIP AUTOMATION</p>
+      <h2>Paste your long video link. Get viral clips.</h2>
+      <div class="auto-box reveal">
+        <form class="auto-form" id="autoForm">
+          <input id="autoLink" type="url" required placeholder="Paste your YouTube / podcast / stream link…" aria-label="Long video link" />
+          <button class="btn primary" type="submit">Start Clipping</button>
+        </form>
+        <div class="auto-steps">
+          <div><b>1</b><span>AI scans your video &amp; finds viral moments</span></div>
+          <div><b>2</b><span>Auto 9:16 crop + animated captions</span></div>
+          <div><b>3</b><span>Hooks, covers &amp; posting handled</span></div>
+          <div><b>4</b><span>Ready clips delivered the same day</span></div>
+        </div>
+        <p class="auto-note">Your link opens in WhatsApp so we can start on it right away — no sign-up needed.</p>
       </div>
     </section>
 
@@ -106,7 +138,7 @@
       <div class="grid process-grid">
         <article class="card reveal"><b class="step">01</b><h3>Send your video</h3><p>Drop a link to your podcast, stream or long video. That's all we need.</p></article>
         <article class="card reveal"><b class="step">02</b><h3>We find viral moments</h3><p>Our editors pick the hooks, stories and reactions most likely to travel.</p></article>
-        <article class="card reveal"><b class="step">03</b><h3>Post &amp; grow</h3><p>Get captioned, ready-to-post clips in 24–48 hours. You just hit upload.</p></article>
+        <article class="card reveal"><b class="step">03</b><h3>Post &amp; grow</h3><p>Get captioned, ready-to-post clips the same day — or we post them for you.</p></article>
       </div>
     </section>
 
@@ -114,22 +146,23 @@
     <section class="section" id="pricing">
       <p class="eyebrow">PRICING</p>
       <h2>Simple monthly plans</h2>
+      <p class="offer-banner reveal">Launch offer: <strong>50% OFF your first month</strong> on every plan</p>
       <div class="grid pricing-grid">
         <article class="card price-card reveal">
-          <h3>Starter</h3><p class="price">₹9,999<span>/month</span></p>
-          <ul><li>✅ 15 clips / month</li><li>✅ Animated captions</li><li>✅ 48h delivery</li><li>✅ 1 revision per clip</li></ul>
-          <a class="btn ghost full" href="#book">Start with Starter</a>
+          <h3>Starter</h3><p class="price">₹2,999<span>/month</span></p><p class="first-month">First month only ₹1,499</p>
+          <ul><li>✅ 15 clips / month</li><li>✅ Animated captions</li><li>✅ Same-day delivery</li><li>✅ 1 revision per clip</li></ul>
+          <a class="btn ghost full" href="https://wa.me/917021142262?text=Hi%20ClipForge!%20I%20want%20the%20Starter%20plan%20(Rs.2,999%2Fmonth%2C%2050%25%20off%20first%20month)." target="_blank" rel="noopener">Start Starter on WhatsApp</a>
         </article>
         <article class="card price-card popular reveal">
           <p class="popular-tag">MOST POPULAR</p>
-          <h3>Growth</h3><p class="price">₹19,999<span>/month</span></p>
-          <ul><li>✅ 30 clips / month</li><li>✅ Captions + hooks + covers</li><li>✅ 24h delivery</li><li>✅ Unlimited revisions</li><li>✅ Trend research</li></ul>
-          <a class="btn primary full" href="#book">Start with Growth</a>
+          <h3>Growth</h3><p class="price">₹5,999<span>/month</span></p><p class="first-month">First month only ₹2,999</p>
+          <ul><li>✅ 30 clips / month</li><li>✅ Captions + hooks + covers</li><li>✅ Same-day delivery</li><li>✅ Unlimited revisions</li><li>✅ Trend research</li></ul>
+          <a class="btn primary full" href="https://wa.me/917021142262?text=Hi%20ClipForge!%20I%20want%20the%20Growth%20plan%20(Rs.5,999%2Fmonth%2C%2050%25%20off%20first%20month)." target="_blank" rel="noopener">Start Growth on WhatsApp</a>
         </article>
         <article class="card price-card reveal">
-          <h3>Pro</h3><p class="price">₹39,999<span>/month</span></p>
-          <ul><li>✅ 60 clips / month</li><li>✅ Everything in Growth</li><li>✅ Dedicated editor</li><li>✅ Posting &amp; scheduling</li><li>✅ Monthly growth report</li></ul>
-          <a class="btn ghost full" href="#book">Start with Pro</a>
+          <h3>Pro</h3><p class="price">₹9,999<span>/month</span></p><p class="first-month">First month only ₹4,999</p>
+          <ul><li>✅ 60 clips / month</li><li>✅ Everything in Growth</li><li>✅ Dedicated editor</li><li>✅ Posting &amp; scheduling on all platforms</li><li>✅ Monthly growth report</li></ul>
+          <a class="btn ghost full" href="https://wa.me/917021142262?text=Hi%20ClipForge!%20I%20want%20the%20Pro%20plan%20(Rs.9,999%2Fmonth%2C%2050%25%20off%20first%20month)." target="_blank" rel="noopener">Start Pro on WhatsApp</a>
         </article>
       </div>
     </section>
@@ -150,10 +183,11 @@
       <p class="eyebrow">FAQ</p>
       <h2>Questions? Answered.</h2>
       <div class="faq">
-        <div class="faq-item"><button>How fast will I get my clips?<span>+</span></button><p>Starter plan delivers in 48 hours, Growth and Pro in 24 hours from receiving your video link.</p></div>
-        <div class="faq-item"><button>What kind of videos do you clip?<span>+</span></button><p>Podcasts, livestreams, webinars, interviews, gaming streams — any long-form video with good moments in it.</p></div>
-        <div class="faq-item"><button>Do you add captions in Hindi/Hinglish?<span>+</span></button><p>Yes — English, Hindi and Hinglish captions, styled to match your brand.</p></div>
-        <div class="faq-item"><button>Can I cancel anytime?<span>+</span></button><p>Yes. Plans are month-to-month with no lock-in. Pause or cancel whenever you like.</p></div>
+        <div class="faq-item"><button aria-expanded="false">How fast will I get my clips?<span>+</span></button><p>Same day. Send your long video link in the morning and your ready-to-post clips land the same day.</p></div>
+        <div class="faq-item"><button aria-expanded="false">What kind of videos do you clip?<span>+</span></button><p>Podcasts, livestreams, webinars, interviews, gaming streams — any long-form video with good moments in it.</p></div>
+        <div class="faq-item"><button aria-expanded="false">Do you add captions in Hindi/Hinglish?<span>+</span></button><p>Yes — English, Hindi and Hinglish captions, styled to match your brand.</p></div>
+        <div class="faq-item"><button aria-expanded="false">Is the first month really 50% off?<span>+</span></button><p>Yes — every plan is half price for your first month: Starter ₹1,499, Growth ₹2,999 and Pro ₹4,999. No lock-in after that.</p></div>
+        <div class="faq-item"><button aria-expanded="false">Can I cancel anytime?<span>+</span></button><p>Yes. Plans are month-to-month with no lock-in. Pause or cancel whenever you like.</p></div>
       </div>
     </section>
 
@@ -163,26 +197,27 @@
         <div>
           <p class="eyebrow">LET'S GO VIRAL</p>
           <h2>Ready for clips that grow your channel?</h2>
-          <p class="sub">Tell us about your channel and we'll reply within 24 hours with a free sample clip plan.</p>
+          <p class="sub">Message us on WhatsApp or fill this form — it opens WhatsApp with your details ready to send. Same-day delivery, first month 50% off.</p>
           <ul class="book-points">
             <li>✅ Free first sample clip</li>
             <li>✅ No lock-in, cancel anytime</li>
-            <li>✅ Reply within 24 hours</li>
+            <li>✅ Same-day clip delivery</li>
+            <li>✅ First month 50% off</li>
           </ul>
         </div>
         <form class="book-form" id="bookForm">
-          <input required id="bkName" placeholder="Your name" autocomplete="name" />
-          <input required id="bkEmail" type="email" placeholder="Email address" autocomplete="email" />
-          <input required id="bkChannel" placeholder="Channel / profile link" />
-          <select id="bkPlan">
-            <option>Starter — ₹9,999/month</option>
-            <option selected>Growth — ₹19,999/month</option>
-            <option>Pro — ₹39,999/month</option>
+          <label class="sr-only" for="bkName">Your name</label><input required id="bkName" placeholder="Your name" autocomplete="name" />
+          <label class="sr-only" for="bkEmail">Email address</label><input required id="bkEmail" type="email" placeholder="Email address" autocomplete="email" />
+          <label class="sr-only" for="bkChannel">Channel / profile link</label><input required id="bkChannel" placeholder="Channel / profile link" />
+          <label class="sr-only" for="bkPlan">Choose a plan</label><select id="bkPlan">
+            <option>Starter — ₹2,999/month (₹1,499 first month)</option>
+            <option selected>Growth — ₹5,999/month (₹2,999 first month)</option>
+            <option>Pro — ₹9,999/month (₹4,999 first month)</option>
             <option>Not sure yet</option>
           </select>
-          <textarea id="bkMsg" rows="3" placeholder="Tell us about your content..."></textarea>
-          <button class="btn primary full" type="submit">Book My Free Sample 🚀</button>
-          <p class="form-success" id="formSuccess" hidden>✅ Done! We'll reply within 24 hours with your free sample plan.</p>
+          <label class="sr-only" for="bkMsg">About your content</label><textarea id="bkMsg" rows="3" placeholder="Tell us about your content..."></textarea>
+          <button class="btn primary full" type="submit">Send on WhatsApp</button>
+          <p class="form-success" id="formSuccess" hidden>WhatsApp khul raha hai — bas Send dabana hai!</p>
         </form>
       </div>
     </section>
@@ -193,12 +228,12 @@
     <p>We turn long videos into viral clips.</p>
     <nav>
       <a href="#services">Services</a><a href="#work">Work</a>
-      <a href="#pricing">Pricing</a><a href="#book">Book a Call</a>
+      <a href="#pricing">Pricing</a><a href="https://wa.me/917021142262" target="_blank" rel="noopener">WhatsApp</a>
     </nav>
     <p class="copy">© 2026 ClipForge. Made by Siddhesh.</p>
   </footer>
 
-  <a class="sticky-cta" href="#book">Get My Free Sample Clip 🚀</a>
+  <a class="sticky-cta" href="https://wa.me/917021142262?text=Hi%20ClipForge!%20I%20want%20viral%20clips%20%E2%80%94%2050%25%20off%20first%20month%2C%20right%3F" target="_blank" rel="noopener">Chat on WhatsApp — 50% Off First Month</a>
   <div class="toast" id="toast" role="status"></div>
 
   <script src="script.js"></script>
