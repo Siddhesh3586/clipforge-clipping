@@ -1,0 +1,18 @@
+/* UNIQUE IDENTITY: Timeline Cutting Room — editing-suite timeline, sprocket holes, timecode labels, lime playhead. */
+body{background-image:radial-gradient(circle at 10px 10px,rgba(155,225,93,.16) 3px,transparent 4px),radial-gradient(circle at calc(100% - 10px) 10px,rgba(155,225,93,.16) 3px,transparent 4px);background-size:26px 34px,26px 34px;background-repeat:repeat-y,repeat-y}
+.header{border-bottom:2px solid var(--lime)}
+.logo{font-family:var(--mono);letter-spacing:-.02em}
+.eyebrow{font-family:var(--mono);text-transform:uppercase;letter-spacing:.18em;color:var(--lime)}
+.eyebrow::before{content:"00:00:00:00  \25B6  ";color:var(--amber)}
+.hero{border-top:1px dashed rgba(155,225,93,.45);border-bottom:1px dashed rgba(155,225,93,.45);position:relative}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:10px;background:repeating-linear-gradient(90deg,rgba(155,225,93,.55) 0 2px,transparent 2px 26px);pointer-events:none}
+h1,h2{letter-spacing:-.035em;text-transform:none}
+.card,.work-card,.price-card,.clip-card,.auto-box,.faq-item{border-radius:6px!important;border-left:4px solid var(--lime)}
+.work-card:nth-child(even),.price-card:nth-child(even){border-left-color:var(--amber)}
+.btn{border-radius:4px!important;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}
+.rec-badge,.popular-tag,.offer-banner{font-family:var(--mono);border-radius:3px!important;letter-spacing:.06em}
+.stats,.views-bar{font-family:var(--mono)}
+input,textarea,select{border-radius:4px!important}
+.marquee{border-top:2px solid var(--lime);border-bottom:2px solid var(--lime);font-family:var(--mono)}
+@media(max-width:640px){body{background-size:18px 30px,18px 30px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
